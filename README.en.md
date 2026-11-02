@@ -58,7 +58,7 @@ Whether Pro is developed, and what it includes, depends on beta usage and feedba
 
 ## Feedback
 
-**Private, no GitHub account:** [Send feedback by email](mailto:hybrid-larval-1l@icloud.com?subject=Turniermanager%20%E2%80%94%20feedback). This opens your mail app; you send the message there. The [feedback page](https://turniermanager-beta.pages.dev/en/feedback/) has an address you can copy if no mail app is configured.
+**Private, no GitHub account:** [Send feedback by email](mailto:arnefranz@gmail.com?subject=Turniermanager%20%E2%80%94%20feedback). This opens your mail app; you send the message there. The [feedback page](https://turniermanager-beta.pages.dev/en/feedback/) has an address you can copy if no mail app is configured.
 
 **Public, GitHub account required:** [Report a bug](https://github.com/arnefranz-del/turniermanager-beta/issues/new?template=bug.yml) · [Suggest an improvement](https://github.com/arnefranz-del/turniermanager-beta/issues/new?template=feedback.yml). General feedback needs only a message; version and operating system are optional.
 
@@ -91,6 +91,6 @@ This repository contains product documentation, downloads and feedback. The app 
 
 Player profiles, check-in, seating, table balancing, PKO/bounties, satellites, remote control and synchronization between computers are not included. Each computer has its own local state.
 
-Provider and contact: Turniermanager · Arne Franz, Rita-Maiburg-Straße 40, 70794 Filderstadt. [Email](mailto:hybrid-larval-1l@icloud.com).
+Provider and contact: Turniermanager · Arne Franz, Rita-Maiburg-Straße 40, 70794 Filderstadt. [Email](mailto:arnefranz@gmail.com).
 
 Documentation updated: 25 October 2026. The release tag identifies public documentation and the manifest. The exact private package build source is recorded separately in the manifest.

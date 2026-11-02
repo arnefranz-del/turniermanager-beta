@@ -7,10 +7,10 @@ body:
     attributes:
       value: |
         Öffentlich, GitHub-Konto nötig. Privat und ohne GitHub: https://turniermanager-beta.pages.dev/de/feedback/
-        Keine echten Teilnehmerdaten, vollständigen Backups, Passwörter oder Tokens hochladen. Sicherheitsprobleme bitte privat an hybrid-larval-1l@icloud.com.
+        Keine echten Teilnehmerdaten, vollständigen Backups, Passwörter oder Tokens hochladen. Sicherheitsprobleme bitte privat an arnefranz@gmail.com.
 
         Public, GitHub account required. Private feedback without GitHub: https://turniermanager-beta.pages.dev/en/feedback/
-        Do not upload real participant data, full backups, passwords or tokens. Report security issues privately to hybrid-larval-1l@icloud.com.
+        Do not upload real participant data, full backups, passwords or tokens. Report security issues privately to arnefranz@gmail.com.
   - type: textarea
     id: problem
     attributes:

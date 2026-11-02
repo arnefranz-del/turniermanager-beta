@@ -72,9 +72,9 @@ Feedback and bug reports help improve the app. Event-day support and response ti
 
 ## Privat schreiben oder öffentlich melden? / Private email or public report?
 
-Privat und ohne GitHub-Konto: [Feedback per E-Mail](mailto:hybrid-larval-1l@icloud.com). Das öffnet dein Mailprogramm; du sendest erst dort. Kein Mailprogramm eingerichtet? Die [Feedbackseite](https://turniermanager-beta.pages.dev/de/feedback/) zeigt die kopierbare Adresse. In der App: **Einstellungen → Programm**. Es werden keine Logs oder Backups automatisch angehängt.
+Privat und ohne GitHub-Konto: [Feedback per E-Mail](mailto:arnefranz@gmail.com). Das öffnet dein Mailprogramm; du sendest erst dort. Kein Mailprogramm eingerichtet? Die [Feedbackseite](https://turniermanager-beta.pages.dev/de/feedback/) zeigt die kopierbare Adresse. In der App: **Einstellungen → Programm**. Es werden keine Logs oder Backups automatisch angehängt.
 
-Private, no GitHub account: [Send feedback by email](mailto:hybrid-larval-1l@icloud.com). This opens your mail app; you send the message there. No mail app configured? The [feedback page](https://turniermanager-beta.pages.dev/en/feedback/) shows the address and a copy button. In the app: **Settings → Application**. No logs or backups are attached automatically.
+Private, no GitHub account: [Send feedback by email](mailto:arnefranz@gmail.com). This opens your mail app; you send the message there. No mail app configured? The [feedback page](https://turniermanager-beta.pages.dev/en/feedback/) shows the address and a copy button. In the app: **Settings → Application**. No logs or backups are attached automatically.
 
 Öffentlich, GitHub-Konto nötig / Public, GitHub account required: [Fehler / Bug](https://github.com/arnefranz-del/turniermanager-beta/issues/new?template=bug.yml) · [Verbesserung / Improvement](https://github.com/arnefranz-del/turniermanager-beta/issues/new?template=feedback.yml). Ein Textfeld reicht für allgemeines Feedback; Version und Betriebssystem sind freiwillig. General feedback needs one text field; version and operating system are optional.
 
