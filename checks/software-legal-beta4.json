@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "version": "0.10.0-beta.4",
+  "sourceCommit": "d442a0b0b65deb17b1fb933f97e7f098d1a6bf55",
+  "tests": {
+    "focusedApp": {
+      "passed": 19,
+      "files": 2
+    },
+    "focusedBuild": {
+      "passed": 32
+    },
+    "typecheckAndBuild": "PASS",
+    "offlineRenderer": {
+      "checks": 27,
+      "screenshots": 13,
+      "httpRequests": 0
+    }
+  },
+  "scope": "Targeted legal document reader, community UI, version/signing/runtime-notice scripts, built renderer and actual full-text hashes. No new OS lifecycle campaign."
+}

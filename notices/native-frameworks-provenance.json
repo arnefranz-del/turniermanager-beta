@@ -1,0 +1,24 @@
+{
+  "electronVersion": "44.3.0",
+  "depsUrl": "https://raw.githubusercontent.com/electron/electron/v44.3.0/DEPS",
+  "depsSha256": "4e085aab8814858a185f375dcff128be228e6d0a88e05a15ad79a75942a084d6",
+  "retrieved": "2026-11-03",
+  "components": [
+    {
+      "name": "ReactiveObjC",
+      "revision": "74ab5baccc6f7202c8ac69a8d1e152c29dc1ea76",
+      "url": "https://raw.githubusercontent.com/ReactiveCocoa/ReactiveObjC/74ab5baccc6f7202c8ac69a8d1e152c29dc1ea76/LICENSE.md",
+      "sha256": "095fec1a3d6ad029fe0661fa6092a272d50af016b1771992e0bba9b2a73e7763",
+      "path": "ReactiveObjC-LICENSE.md",
+      "license": "See complete original text"
+    },
+    {
+      "name": "Mantle",
+      "revision": "2a8e2123a3931038179ee06105c9e6ec336b12ea",
+      "url": "https://raw.githubusercontent.com/Mantle/Mantle/2a8e2123a3931038179ee06105c9e6ec336b12ea/LICENSE.md",
+      "sha256": "285eede6f638adc9c352be7d66134611e5ea95044095a84de9867fb864e66eab",
+      "path": "Mantle-LICENSE.md",
+      "license": "See complete original text"
+    }
+  ]
+}

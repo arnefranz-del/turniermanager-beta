@@ -1,0 +1,31 @@
+{
+  "result": "PASS",
+  "version": "0.10.0-beta.4",
+  "sourceCommit": "d442a0b0b65deb17b1fb933f97e7f098d1a6bf55",
+  "scope": "Actual final DMG or embedded NSIS app bytes; complete offline terms/original notices and production metadata. No native installation or lifecycle run.",
+  "checks": [
+    "Legal catalogue: 17 exact document hashes",
+    "Runtime inventory: 12 exact original notice hashes",
+    "Notice overview retains the actual version or pinned revision for every original notice",
+    "Approved current terms exact; historical terms byte-identical; no stale draft",
+    "Native macOS notices: platform-correct, complete original bytes including Mantle Proton/Bitswift",
+    "Chromium original matches target archives and Windows root payload when applicable",
+    "Exact ASAR metadata and production build: new version, Arne Franz, private, no QA hook",
+    "No audit originals, project memory or development-only parsing tools in ASAR"
+  ],
+  "buildReceipt": {
+    "kind": "human",
+    "platform": "mac",
+    "mode": "community",
+    "signing": "beta",
+    "version": "0.10.0-beta.4",
+    "sha": "d442a0b0b65deb17b1fb933f97e7f098d1a6bf55",
+    "sourceTree": "7dc3c47b970a6b5cc3b04474f1bf80a1f22c0206",
+    "cleanSource": true
+  },
+  "architecture": [
+    "x86_64",
+    "arm64"
+  ],
+  "signatureVerification": "codesign --verify --deep --strict passed (ad hoc)"
+}

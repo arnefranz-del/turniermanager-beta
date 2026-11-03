@@ -1,8 +1,8 @@
 # Installation & erstes Turnier
 
-[Startseite](../README.md) · [English](INSTALLATION.en.md) · [Hilfe auf der Website](https://turniermanager-beta.pages.dev/de/help/)
+[Startseite](../README.md) · [English](INSTALLATION.en.md) · [Hilfe auf der Website](https://poker-turniermanager.pages.dev/de/help/)
 
-Für die kostenlose Beta 0.9.0-beta.4.3 auf Windows x64 und Mac (Apple Silicon und Intel). Anleitung vom 25. Oktober 2026.
+Für die kostenlose Beta 0.10.0-beta.4 auf Windows x64 und Mac (Apple Silicon und Intel). Anleitung vom 3. November 2026.
 
 <a name="install"></a>
 
@@ -10,13 +10,13 @@ Für die kostenlose Beta 0.9.0-beta.4.3 auf Windows x64 und Mac (Apple Silicon u
 
 ### Mac
 
-1. Lade die Mac-Datei über die [Downloads](https://turniermanager-beta.pages.dev/de/#downloads) herunter und öffne das DMG.
+1. Lade die Mac-Datei über die [Downloads](https://poker-turniermanager.pages.dev/de/#downloads) herunter und öffne das DMG.
 1. Kopiere Turniermanager nach „Programme“. Wirf das DMG aus und starte die kopierte App.
 1. Die Beta ist ad hoc signiert, aber nicht mit einem Apple-Entwicklerzertifikat signiert und nicht notarisiert. Wenn macOS den unbekannten Entwickler meldet, prüfe zuerst die Herkunft der Datei. Lies [Apples Anleitung](https://support.apple.com/de-de/102445). Starte die kopierte App einmal. Öffne danach „Systemeinstellungen → Datenschutz & Sicherheit“ und scrolle zum Bereich „Sicherheit“. Falls dort genau diese App und „Dennoch öffnen“ erscheinen, kannst du bewusst über den Start entscheiden. Fehlt dieser Eintrag, brich ab und melde den angezeigten Text; deaktiviere Gatekeeper nicht.
 
 ### Windows x64
 
-1. Lade die Windows-Datei über die [Downloads](https://turniermanager-beta.pages.dev/de/#downloads) herunter.
+1. Lade die Windows-Datei über die [Downloads](https://poker-turniermanager.pages.dev/de/#downloads) herunter.
 1. Öffne das Setup unter deinem Benutzerkonto und schließe die Installation ab.
 1. Starte die installierte App über ihren Programmeintrag. Das Paket ist unsigniert; Windows kann deshalb einen unbekannten Herausgeber oder eine Sicherheitswarnung anzeigen.
 
@@ -119,12 +119,14 @@ Jeder Rechner hat seinen eigenen Stand. Eine Sicherungsdatei synchronisiert kein
 
 Darunter steht die E-Mail-Adresse als Alternative ohne GitHub-Konto. Der Klick öffnet dein Mailprogramm. Erst dort schreibst und sendest du die Nachricht. Die App verschickt keine Logs, Teilnehmerdaten oder Backups automatisch.
 
-[Hier findest du beide Feedbackwege und die kopierbare Adresse.](https://turniermanager-beta.pages.dev/de/feedback/)
+[Hier findest du beide Feedbackwege und die kopierbare Adresse.](https://poker-turniermanager.pages.dev/de/feedback/)
 
 ## Geprüfte Systeme und Grenzen
 
 <details>
 <summary>Technische Prüfnachweise</summary>
+
+Aktuelle Beta 0.10.0-beta.4: Build, tatsächliche Installer-Inhalte und gezielte Rechtshinweisprüfungen; keine neue native Betriebssystem-Abnahme. Die folgenden 4.3-Nativnachweise sind historisch.
 
 Das installierte 4.3-Paket wurde auf einem physischen Intel-iMac mit macOS 14.7 geprüft: bestätigter Bubble-Rang am Arbeitsplatz und in der Spieleranzeige, unveränderte bestätigte Beträge und normaler Programmausstieg. Die englische Bedienübersicht und der Dialog wurden ebenfalls geprüft. Die Spieleraufnahme ist deutsch. Frühere weitergehende Prüfungen der 4er-Reihe bleiben ihrer jeweiligen Version zugeordnet. Kein neuer Apple-Silicon-, MacBook-, HDMI-, Audio- oder Recovery-Nativtest mit 4.3.
 

@@ -6,10 +6,10 @@ body:
   - type: markdown
     attributes:
       value: |
-        Öffentlich, GitHub-Konto nötig. Privat und ohne GitHub: https://turniermanager-beta.pages.dev/de/feedback/
+        Öffentlich, GitHub-Konto nötig. Privat und ohne GitHub: https://poker-turniermanager.pages.dev/de/feedback/
         Keine echten Teilnehmerdaten, vollständigen Backups, Passwörter oder Tokens hochladen. Sicherheitsprobleme bitte privat an arnefranz@gmail.com.
 
-        Public, GitHub account required. Private feedback without GitHub: https://turniermanager-beta.pages.dev/en/feedback/
+        Public, GitHub account required. Private feedback without GitHub: https://poker-turniermanager.pages.dev/en/feedback/
         Do not upload real participant data, full backups, passwords or tokens. Report security issues privately to arnefranz@gmail.com.
   - type: textarea
     id: problem

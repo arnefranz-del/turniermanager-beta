@@ -58,6 +58,7 @@
   {
     "name": "Electron",
     "version": "44.3.0",
+    "target": "win",
     "license": "See bundled license text",
     "path": "notices/electron-LICENSE",
     "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
@@ -65,10 +66,9 @@
   {
     "name": "Chromium and bundled software",
     "version": "44.3.0",
+    "target": "win",
     "license": "See bundled license text",
     "path": "notices/LICENSES.chromium.windows.html",
-    "sha256": "7b328b8c7463ac9bfc7dc648c751533517c8441a0b5b21047d6c0b2620e60d70",
-    "versionRole": "Electron release supplying this Windows license collection",
-    "chromiumVersion": "152.0.7977.78"
+    "sha256": "7b328b8c7463ac9bfc7dc648c751533517c8441a0b5b21047d6c0b2620e60d70"
   }
 ]

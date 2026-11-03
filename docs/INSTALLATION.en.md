@@ -1,8 +1,8 @@
 # Installation & your first tournament
 
-[Home](../README.en.md) · [Deutsch](INSTALLATION.de.md) · [Website help](https://turniermanager-beta.pages.dev/en/help/)
+[Home](../README.en.md) · [Deutsch](INSTALLATION.de.md) · [Website help](https://poker-turniermanager.pages.dev/en/help/)
 
-For free beta 0.9.0-beta.4.3 on Windows x64 and Mac (Apple Silicon and Intel). Guide updated on 25 October 2026.
+For free beta 0.10.0-beta.4 on Windows x64 and Mac (Apple Silicon and Intel). Guide updated on 3 November 2026.
 
 <a name="install"></a>
 
@@ -10,13 +10,13 @@ For free beta 0.9.0-beta.4.3 on Windows x64 and Mac (Apple Silicon and Intel). G
 
 ### Mac
 
-1. Get the Mac file from [Downloads](https://turniermanager-beta.pages.dev/en/#downloads) and open the DMG.
+1. Get the Mac file from [Downloads](https://poker-turniermanager.pages.dev/en/#downloads) and open the DMG.
 1. Copy Turniermanager to Applications. Eject the DMG, then launch the copied app.
 1. This beta is ad-hoc signed, but not Developer ID signed or notarized. If macOS warns about an unidentified developer, check where the file came from and read [Apple’s guide](https://support.apple.com/en-us/102445). Try opening the copied app once. Then open System Settings → Privacy & Security and scroll to Security. If the entry names this app and offers Open Anyway, you can deliberately decide whether to open it. If the entry is absent, stop and report the message; do not disable Gatekeeper.
 
 ### Windows x64
 
-1. Get the Windows file from [Downloads](https://turniermanager-beta.pages.dev/en/#downloads).
+1. Get the Windows file from [Downloads](https://poker-turniermanager.pages.dev/en/#downloads).
 1. Run Setup under your user account and complete the installation.
 1. Launch the installed app from its program entry. The package is unsigned, so Windows may show an unknown publisher or a security warning.
 
@@ -119,7 +119,7 @@ Open “Settings → Application”. “Give feedback” opens the public GitHub
 
 The email address underneath offers an alternative without GitHub. Clicking it opens your mail app. You write and send the message there. The app does not automatically attach or send logs, participant data or backups.
 
-[Find both feedback options and the copyable address here.](https://turniermanager-beta.pages.dev/en/feedback/)
+[Find both feedback options and the copyable address here.](https://poker-turniermanager.pages.dev/en/feedback/)
 
 ## Tested systems and limits
 
@@ -133,3 +133,5 @@ The installed 4.3 package was checked in an isolated Windows 10 Home VM (19045, 
 [Exact filenames, sizes and SHA-256](../release-manifest.json) · [Current and earlier qualification](../checks/README.md). These are test environments, not inferred minimum requirements.
 
 </details>
+
+Current beta 0.10.0-beta.4: [check scope and limits](../release-manifest.json). Installer contents and focused legal-notice checks passed; no new native OS acceptance. Earlier 4.3 native records remain historical.

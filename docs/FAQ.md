@@ -1,8 +1,8 @@
 # Fragen & Antworten / Questions & answers
 
-[Deutsch](../README.md) · [English](../README.en.md) · [Hilfe](https://turniermanager-beta.pages.dev/de/help/) · [Help](https://turniermanager-beta.pages.dev/en/help/)
+[Deutsch](../README.md) · [English](../README.en.md) · [Hilfe](https://poker-turniermanager.pages.dev/de/help/) · [Help](https://poker-turniermanager.pages.dev/en/help/)
 
-Stand / Updated: 25. Oktober / October 2026. App: 0.9.0-beta.4.3.
+Stand / Updated: 3. November / November 2026. App: 0.10.0-beta.4.
 
 ## Was kostet diese Beta? / What does this beta cost?
 
@@ -72,9 +72,9 @@ Feedback and bug reports help improve the app. Event-day support and response ti
 
 ## Privat schreiben oder öffentlich melden? / Private email or public report?
 
-Privat und ohne GitHub-Konto: [Feedback per E-Mail](mailto:arnefranz@gmail.com). Das öffnet dein Mailprogramm; du sendest erst dort. Kein Mailprogramm eingerichtet? Die [Feedbackseite](https://turniermanager-beta.pages.dev/de/feedback/) zeigt die kopierbare Adresse. In der App: **Einstellungen → Programm**. Es werden keine Logs oder Backups automatisch angehängt.
+Privat und ohne GitHub-Konto: [Feedback per E-Mail](mailto:arnefranz@gmail.com). Das öffnet dein Mailprogramm; du sendest erst dort. Kein Mailprogramm eingerichtet? Die [Feedbackseite](https://poker-turniermanager.pages.dev/de/feedback/) zeigt die kopierbare Adresse. In der App: **Einstellungen → Programm**. Es werden keine Logs oder Backups automatisch angehängt.
 
-Private, no GitHub account: [Send feedback by email](mailto:arnefranz@gmail.com). This opens your mail app; you send the message there. No mail app configured? The [feedback page](https://turniermanager-beta.pages.dev/en/feedback/) shows the address and a copy button. In the app: **Settings → Application**. No logs or backups are attached automatically.
+Private, no GitHub account: [Send feedback by email](mailto:arnefranz@gmail.com). This opens your mail app; you send the message there. No mail app configured? The [feedback page](https://poker-turniermanager.pages.dev/en/feedback/) shows the address and a copy button. In the app: **Settings → Application**. No logs or backups are attached automatically.
 
 Öffentlich, GitHub-Konto nötig / Public, GitHub account required: [Fehler / Bug](https://github.com/arnefranz-del/turniermanager-beta/issues/new?template=bug.yml) · [Verbesserung / Improvement](https://github.com/arnefranz-del/turniermanager-beta/issues/new?template=feedback.yml). Ein Textfeld reicht für allgemeines Feedback; Version und Betriebssystem sind freiwillig. General feedback needs one text field; version and operating system are optional.
 
@@ -88,9 +88,9 @@ See the full [beta terms](../BETA_TERMS.md). The app source remains private; thi
 
 ## Kann ich die Bedienung im Browser ausprobieren? / Can I try it in a browser?
 
-Ja, als begrenzte [interaktive Vorschau mit Beispieldaten](https://turniermanager-beta.pages.dev/de/#demo-open). Sie speichert kein echtes Turnier und überträgt keine Demoeingaben. Die vollständige Turnierverwaltung läuft in der Desktop-App.
+Die [Website](https://poker-turniermanager.pages.dev/de/) zeigt die Anwendung. Für die Erprobung nutze den offiziellen Beta-Download.
 
-Yes, in a limited [interactive preview with example data](https://turniermanager-beta.pages.dev/en/#demo-open). It does not save a real tournament or transmit demo input. Use the desktop app to run a real tournament.
+The [website](https://poker-turniermanager.pages.dev/en/) shows the application. Use the official beta download to evaluate it.
 
 ## Ist das bereits die fertige Pro-Version? / Is this already the finished Pro version?
 

@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Privat und ohne GitHub schreiben / Private feedback without GitHub
-    url: https://turniermanager-beta.pages.dev/de/feedback/
+    url: https://poker-turniermanager.pages.dev/de/feedback/
     about: Privater E-Mail-Weg und kopierbare Adresse, auch auf Englisch. / Send private feedback by email or copy the address; English is also available.
   - name: Sicherheitsproblem privat melden / Private security report
     url: mailto:arnefranz@gmail.com?subject=Turniermanager%20security

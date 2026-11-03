@@ -1,0 +1,84 @@
+{
+  "result": "PASS",
+  "version": "0.10.0-beta.4",
+  "sourceCommit": "d442a0b0b65deb17b1fb933f97e7f098d1a6bf55",
+  "scope": "Actual final DMG or embedded NSIS app bytes; complete offline terms/original notices and production metadata. No native installation or lifecycle run.",
+  "checks": [
+    "Legal catalogue: 15 exact document hashes",
+    "Runtime inventory: 10 exact original notice hashes",
+    "Notice overview retains the actual version or pinned revision for every original notice",
+    "Approved current terms exact; historical terms byte-identical; no stale draft",
+    "Native macOS notices: platform-correct, complete original bytes including Mantle Proton/Bitswift",
+    "Chromium original matches target archives and Windows root payload when applicable",
+    "Exact ASAR metadata and production build: new version, Arne Franz, private, no QA hook",
+    "No audit originals, project memory or development-only parsing tools in ASAR"
+  ],
+  "buildReceipt": {
+    "kind": "human",
+    "platform": "win",
+    "mode": "community",
+    "signing": "beta",
+    "version": "0.10.0-beta.4",
+    "sha": "d442a0b0b65deb17b1fb933f97e7f098d1a6bf55",
+    "sourceTree": "7dc3c47b970a6b5cc3b04474f1bf80a1f22c0206",
+    "cleanSource": true
+  },
+  "manufacturerMetadata": [
+    {
+      "artifact": "Turniermanager.exe",
+      "strings": {
+        "CompanyName": [
+          "Arne Franz"
+        ],
+        "FileDescription": [
+          "Turniermanager"
+        ],
+        "FileVersion": [
+          "0.10.0-beta.4"
+        ],
+        "InternalName": [
+          "Turniermanager"
+        ],
+        "LegalCopyright": [
+          "© 2026 Arne Franz · Poker TurnierManager"
+        ],
+        "OriginalFilename": [
+          ""
+        ],
+        "ProductName": [
+          "Turniermanager"
+        ],
+        "ProductVersion": [
+          "0.10.0.0"
+        ],
+        "SquirrelAwareVersion": [
+          "1"
+        ]
+      }
+    },
+    {
+      "artifact": "Turniermanager-0.10.0-beta.4-windows-x64-Setup.exe",
+      "strings": {
+        "CompanyName": [
+          "Arne Franz"
+        ],
+        "FileDescription": [
+          "Lokale Electron-Desktop-App fuer Pokerturniere im Casino-Livebetrieb."
+        ],
+        "FileVersion": [
+          "0.10.0-beta.4"
+        ],
+        "LegalCopyright": [
+          "© 2026 Arne Franz · Poker TurnierManager"
+        ],
+        "ProductName": [
+          "Turniermanager"
+        ],
+        "ProductVersion": [
+          "0.10.0-beta.4"
+        ]
+      }
+    }
+  ],
+  "archiveIntegrity": "NSIS and embedded app-64.7z integrity tested and extracted"
+}

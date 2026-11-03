@@ -1,3 +1,7 @@
+# Current release checks · 0.10.0-beta.4
+
+Current build and package records are listed in [the manifest](../release-manifest.json). Their PASS results cover only the stated software and payload checks. The owner approved publication on 2026-11-03. No new native Windows or macOS lifecycle campaign was run for this release. Existing historical checks below retain their original versions and are not evidence of reruns on 0.10.0-beta.4.
+
 # Prüfnachweise / Qualification evidence
 
 ## Aktuelle Version 0.9.0-beta.4.3 / Current version

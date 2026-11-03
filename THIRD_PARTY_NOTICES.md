@@ -12,5 +12,7 @@ The following locked runtime components retain their own licenses and notices. T
 - scheduler 0.27.0: [license text](notices/node_modules_scheduler.txt)
 - Electron 44.3.0: [license text](notices/electron-LICENSE)
 - Chromium and bundled software supplied with Electron 44.3.0 (Chromium 152.0.7977.78): [license text](notices/LICENSES.chromium.html)
+- ReactiveObjC 74ab5baccc6f7202c8ac69a8d1e152c29dc1ea76: [license text](notices/ReactiveObjC-LICENSE.md)
+- Mantle 2a8e2123a3931038179ee06105c9e6ec336b12ea: [license text](notices/Mantle-LICENSE.md)
 
-The Chromium collection above is the original macOS collection. The Windows package supplies its own original [Chromium and bundled-software license collection](notices/LICENSES.chromium.windows.html). Shared component license texts are byte-identical. The [Windows inventory](notices/runtime-inventory.windows.json) identifies the exact public license paths and SHA-256 values; the separate Windows notices ZIP preserves the original packaged notice directory and index without edits. Both packages use Electron 44.3.0 and Chromium 152.0.7977.78. Corresponding sources are available immediately as described in [Third-party sources](docs/THIRD_PARTY_SOURCES.md).
+The collection above is the original macOS set. The Windows original [Chromium collection](notices/LICENSES.chromium.windows.html) is provided separately. Both complete package notice sets, current and historical beta terms are in the [release notices ZIP](https://github.com/arnefranz-del/turniermanager-beta/releases/download/v0.10.0-beta.4/Turniermanager-0.10.0-beta.4-notices.zip). [Corresponding third-party sources](docs/THIRD_PARTY_SOURCES.md) are available with the same release.

@@ -1,5 +1,13 @@
 # Versionshinweise / Release notes
 
+## 0.10.0-beta.4 · 2026-11-03
+
+- Freigegebene DE-/EN-Beta-Bedingungen und vollständige Offline-Rechtshinweise.
+- Dezenter App-Zugang: „Über TurnierManager“ → „Rechtliche Hinweise“, ohne zusätzliche Copyright-Footer.
+- Vollständige originale Drittanbietertexte einschließlich ReactiveObjC/Mantle; korrekte Herstellerdaten und zielrichtige Chromium-Hinweise.
+- Approved DE/EN beta terms, complete offline notices and discreet About → Legal Notices access. No new tournament features or logic changes.
+- Build, installer contents and focused legal regressions checked; no new native OS acceptance campaign. See the current manifest for scope and limits.
+
 ## 0.9.0-beta.4.3 — Wieder einsteigen und den Abend führen / Return to your tournament and run the event
 
 25. Oktober 2026 / 25 October 2026. Kostenlose private und gewerbliche Erprobung gemäß [Beta-Bedingungen](https://github.com/arnefranz-del/turniermanager-beta/blob/main/BETA_TERMS.md).

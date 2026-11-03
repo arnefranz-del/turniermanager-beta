@@ -8,7 +8,7 @@ Die enthaltene FFmpeg-Bibliothek steht unter LGPL2.1 oder später. Der Mozilla-`
 
 The bundled FFmpeg library is licensed under LGPL2.1 or later. The Mozilla `url_parse` contribution retains its MPL1.1 option. Its corresponding sources, the actual Electron patch, original build configuration and instructions are available immediately with the same release:
 
-[Turniermanager-0.9.0-beta.4.3-third-party-sources.tar.gz](https://github.com/arnefranz-del/turniermanager-beta/releases/download/v0.9.0-beta.4.3/Turniermanager-0.9.0-beta.4.3-third-party-sources.tar.gz)
+[Turniermanager-0.10.0-beta.4-third-party-sources.tar.gz](https://github.com/arnefranz-del/turniermanager-beta/releases/download/v0.10.0-beta.4/Turniermanager-0.10.0-beta.4-third-party-sources.tar.gz)
 
 - Bytes: `18377570`
 - SHA-256: `585446a4c0839204d8be2af0e66473fb91dd069d13c5d3f51ffbb75886c78000`
@@ -21,6 +21,6 @@ Versionen / Versions: Electron44.3.0 (`07e460719c75b2ec5ee4893f7d2192ef31c7b8c2`
 
 ## Zuordnung dieser Ausgabe / Mapping for this release
 
-Beta 4.3 nutzt weiterhin Electron 44.3.0 mit derselben Chromium-/FFmpeg-Laufzeit. Das Quellenarchiv wurde ursprünglich für Beta 2 zusammengestellt und für diese Ausgabe unter dem neuen Dateinamen **byteidentisch kopiert**; Größe und SHA-256 sind unverändert. Die ursprünglichen Beta-2-Bezüge in den internen Archivunterlagen bleiben als Herkunftsangabe erhalten. Das ist eine Wiederverwendung der passenden Drittquellen, keine Behauptung identischen App-Codes. Die Laufzeit-Lizenztexte wurden ebenfalls unverändert übernommen; die originalen Chromium-Hinweise für Mac und Windows liegen getrennt vor.
+Beta 0.10.0-beta.4 nutzt weiterhin Electron 44.3.0 mit derselben Chromium-/FFmpeg-Laufzeit. Das Quellenarchiv wurde ursprünglich für Beta 2 zusammengestellt und für diese Ausgabe unter dem neuen Dateinamen **byteidentisch kopiert**; Größe und SHA-256 sind unverändert. Die ursprünglichen Beta-2-Bezüge in den internen Archivunterlagen bleiben als Herkunftsangabe erhalten. Das ist eine Wiederverwendung der passenden Drittquellen, keine Behauptung identischen App-Codes. Die Laufzeit-Lizenztexte wurden ebenfalls unverändert übernommen; die originalen Chromium-Hinweise für Mac und Windows liegen getrennt vor.
 
-Beta 4.3 still uses Electron 44.3.0 with the same Chromium/FFmpeg runtime. The source archive was originally assembled for beta 2 and is **copied byte for byte** under the new release filename; its size and SHA-256 are unchanged. Original beta-2 references inside the archive remain as provenance. This reuses the corresponding third-party sources and does not claim identical application code. Runtime license texts are also unchanged; the original Mac and Windows Chromium notice collections are provided separately.
+Beta 0.10.0-beta.4 still uses Electron 44.3.0 with the same Chromium/FFmpeg runtime. The source archive was originally assembled for beta 2 and is **copied byte for byte** under the new release filename; its size and SHA-256 are unchanged. Original beta-2 references inside the archive remain as provenance. This reuses the corresponding third-party sources and does not claim identical application code. Runtime license texts are also unchanged; the original Mac and Windows Chromium notice collections are provided separately.

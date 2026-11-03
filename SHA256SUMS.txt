@@ -1,7 +1,8 @@
-0436ca25374d665add3408de2b8f923d1b5c47271781d23cf1b60e766fae8c45  RELEASE_NOTES.md
-694caf7d74742e5bc093dff91e7471fdf6098d0dbc2824a80976da101d1cd5f4  Turniermanager-0.9.0-beta.4.3-checks.zip
-46962f42fa4a6610731dab090e5c2c30f4a3c77b17a69063946b4891352d16c6  Turniermanager-0.9.0-beta.4.3-macos-universal.dmg
-67b19aea5f6d4272af3c04384f0ebc93768c2f2887c7cbeed5e52f087e6434e5  Turniermanager-0.9.0-beta.4.3-notices.zip
-585446a4c0839204d8be2af0e66473fb91dd069d13c5d3f51ffbb75886c78000  Turniermanager-0.9.0-beta.4.3-third-party-sources.tar.gz
-94a4d97cdc015095bc8b78ff98f87c74b12730c2030db2b9bdb34ec4bf9f1266  Turniermanager-0.9.0-beta.4.3-windows-x64-Setup.exe
-aba54adcdfbe050b7868e311d256e974f05b6c482d6b5c2f398f8b1fc6ea94a0  release-manifest.json
+6f4302af9917093d7207078fc8febd8a907270db896ba59bb0f95c4045ce9b3b  BETA_TERMS.md
+f10ebbe6d56b456fef2fc119a2e8f75c0ede40334efe83df94a57338be541106  RELEASE_NOTES.md
+a90a688d8c08cc13a07e7183bec013a6e62cabe9d7cf6696c7cbd17b5cc7ddae  Turniermanager-0.10.0-beta.4-checks.zip
+f0740ea4dd98e86489f5c80a3940ccd4525122305df836e19a323e4788e3b2f6  Turniermanager-0.10.0-beta.4-macos-universal.dmg
+151501fc530fcbd4eb0e65649bc5a2a7c71110f3fdb523030e4dbe78e4ed4a18  Turniermanager-0.10.0-beta.4-notices.zip
+585446a4c0839204d8be2af0e66473fb91dd069d13c5d3f51ffbb75886c78000  Turniermanager-0.10.0-beta.4-third-party-sources.tar.gz
+f43473efc40310c21fc7c8a3ca58a563bb05498f493c09051dc169cfce1fa9e5  Turniermanager-0.10.0-beta.4-windows-x64-Setup.exe
+81f24e7a050932405d29b9e612eebcd44e488cc1ef6ecc3aa7c1fb4546b4680d  release-manifest.json

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "channel": "public-beta",
-  "version": "0.9.0-beta.4.3",
-  "releaseDate": "2026-10-25",
+  "version": "0.10.0-beta.4",
+  "releaseDate": "2026-11-03",
   "sourceVisibility": "private",
-  "sourceCommit": "5aed85a1670e45224c5c1ecb486622999d232607",
-  "sourceTree": "8945a98c301e8bac2400e0699698414e51dd41d7",
-  "sourceCommitRole": "Exact clean source used to build both unchanged delivered HUMAN packages; documentation and later integration commits are distinct.",
+  "sourceCommit": "d442a0b0b65deb17b1fb933f97e7f098d1a6bf55",
+  "sourceTree": "7dc3c47b970a6b5cc3b04474f1bf80a1f22c0206",
+  "sourceCommitRole": "Exact clean source used to build both delivered production packages.",
   "license": {
     "id": "LicenseRef-Turniermanager-Beta",
     "ownerApproved": true,
@@ -18,98 +18,83 @@
     {
       "platform": "macos",
       "architecture": "universal",
-      "file": "Turniermanager-0.9.0-beta.4.3-macos-universal.dmg",
-      "bytes": 232740252,
-      "sha256": "46962f42fa4a6610731dab090e5c2c30f4a3c77b17a69063946b4891352d16c6",
+      "file": "Turniermanager-0.10.0-beta.4-macos-universal.dmg",
+      "bytes": 234814435,
+      "sha256": "f0740ea4dd98e86489f5c80a3940ccd4525122305df836e19a323e4788e3b2f6",
       "status": "approved",
       "signing": "ad-hoc-not-notarized",
-      "buildSourceCommit": "5aed85a1670e45224c5c1ecb486622999d232607",
-      "testedEnvironment": "macOS 14.7 / x86_64 / physical Intel iMac",
+      "buildSourceCommit": "d442a0b0b65deb17b1fb933f97e7f098d1a6bf55",
+      "testedEnvironment": "macOS 14.7 / x86_64: final package byte inspection and isolated Electron renderer; no new native macOS acceptance",
       "checks": [
         {
-          "file": "macos-beta4-3.json",
-          "sha256": "7cfdcc69ebd56a501e4265dd12fcbf1506298bea5cd6ef4c4f806c5953178d20",
+          "file": "macos-legal-beta4.json",
+          "sha256": "802f2547ae41c11ba8ea5e498a3203c175f6705d505960f9de69457f2cff7280",
           "result": "PASS",
-          "version": "0.9.0-beta.4.3",
-          "scope": "Focused installed-app Bubble rank, amount retention and normal quit"
+          "version": "0.10.0-beta.4",
+          "scope": "Actual final DMG or embedded NSIS app bytes; complete offline terms/original notices and production metadata. No native installation or lifecycle run."
         },
         {
-          "file": "packages-beta4-3.json",
-          "sha256": "64d3f9ab6a41927fe2b90c22d3d6eb950e8cf9e15ef9f55f43a5a433fa9bab2d",
+          "file": "software-legal-beta4.json",
+          "sha256": "3b147d6d8ce5b36239d64baa1825126476ffba65c8b14c1dd1e92813ae96d166",
           "result": "PASS",
-          "version": "0.9.0-beta.4.3",
-          "scope": "Exact artifact/source identity and runtime package structure"
-        },
-        {
-          "file": "software-beta4-3.json",
-          "sha256": "1a30866e290bd59df3572b82649959aaf720b4ce3d503a0e679c90dd82f11041",
-          "result": "PASS",
-          "version": "0.9.0-beta.4.3",
-          "scope": "Software tests, typecheck/build and built renderer"
+          "version": "0.10.0-beta.4",
+          "scope": "Targeted legal document reader, community UI, version/signing/runtime-notice scripts, built renderer and actual full-text hashes. No new OS lifecycle campaign."
         }
       ],
       "limits": [
-        "English player-window locale was not natively checked.",
-        "No new native restart, audio, recovery, running-clock or uninstall test with 4.3.",
-        "No Apple Silicon, MacBook or physical HDMI acceptance.",
-        "Ad-hoc signature only; no Developer ID or notarization."
+        "No new native installation, lifecycle, audio, recovery, sleep or uninstall campaign for this release.",
+        "Earlier native checks are historical and retain their original version identities.",
+        "Ad hoc signature; no Developer ID, notarization or new Apple Silicon hardware acceptance."
       ]
     },
     {
       "platform": "windows",
       "architecture": "x64",
-      "file": "Turniermanager-0.9.0-beta.4.3-windows-x64-Setup.exe",
-      "bytes": 112932150,
-      "sha256": "94a4d97cdc015095bc8b78ff98f87c74b12730c2030db2b9bdb34ec4bf9f1266",
+      "file": "Turniermanager-0.10.0-beta.4-windows-x64-Setup.exe",
+      "bytes": 113511209,
+      "sha256": "f43473efc40310c21fc7c8a3ca58a563bb05498f493c09051dc169cfce1fa9e5",
       "status": "approved",
       "signing": "unsigned",
-      "buildSourceCommit": "5aed85a1670e45224c5c1ecb486622999d232607",
-      "testedEnvironment": "Windows 10 Home / 19045 / x64 / isolated VirtualBox VM",
+      "buildSourceCommit": "d442a0b0b65deb17b1fb933f97e7f098d1a6bf55",
+      "testedEnvironment": "macOS 14.7 / x86_64: final package byte inspection and isolated Electron renderer; no new native Windows acceptance",
       "checks": [
         {
-          "file": "windows-beta4-3.json",
-          "sha256": "b84ad89e8dbcff232817992eaa10df5db5b0e49248e317ff55e12dd5dc8d418c",
+          "file": "windows-legal-beta4.json",
+          "sha256": "ac84e349ae514086b079601d831b3b45c7bcd2ac05a4b6ed3030d06829fd3875",
           "result": "PASS",
-          "version": "0.9.0-beta.4.3",
-          "scope": "Focused installed-app Bubble rank, amount retention and normal quit"
+          "version": "0.10.0-beta.4",
+          "scope": "Actual final DMG or embedded NSIS app bytes; complete offline terms/original notices and production metadata. No native installation or lifecycle run."
         },
         {
-          "file": "packages-beta4-3.json",
-          "sha256": "64d3f9ab6a41927fe2b90c22d3d6eb950e8cf9e15ef9f55f43a5a433fa9bab2d",
+          "file": "software-legal-beta4.json",
+          "sha256": "3b147d6d8ce5b36239d64baa1825126476ffba65c8b14c1dd1e92813ae96d166",
           "result": "PASS",
-          "version": "0.9.0-beta.4.3",
-          "scope": "Exact artifact/source identity and runtime package structure"
-        },
-        {
-          "file": "software-beta4-3.json",
-          "sha256": "1a30866e290bd59df3572b82649959aaf720b4ce3d503a0e679c90dd82f11041",
-          "result": "PASS",
-          "version": "0.9.0-beta.4.3",
-          "scope": "Software tests, typecheck/build and built renderer"
+          "version": "0.10.0-beta.4",
+          "scope": "Targeted legal document reader, community UI, version/signing/runtime-notice scripts, built renderer and actual full-text hashes. No new OS lifecycle campaign."
         }
       ],
       "limits": [
-        "Only the German fourth Bubble rank was natively checked; English and tenth-rank pagination are separate software evidence.",
-        "No new native restart, audio, recovery, timer or uninstall test with 4.3.",
-        "No Windows 11, physical Windows hardware, physical sleep or HDMI acceptance.",
-        "Unsigned installer and application; no Authenticode certificate."
+        "No new native installation, lifecycle, audio, recovery, sleep or uninstall campaign for this release.",
+        "Earlier native checks are historical and retain their original version identities.",
+        "Unsigned Windows package."
       ]
     }
   ],
   "unavailablePlatforms": [],
+  "publicTagRole": "Public documentation and legal-notice revision; no application source",
+  "qualificationPolicy": "Owner authorized publication on 2026-11-03. PASS records cover the actual bounded software and final payload checks stated, not native OS acceptance. Prior native evidence remains version-bound. No new lifecycle investigations were performed.",
   "thirdPartySources": {
-    "file": "Turniermanager-0.9.0-beta.4.3-third-party-sources.tar.gz",
+    "file": "Turniermanager-0.10.0-beta.4-third-party-sources.tar.gz",
     "bytes": 18377570,
     "sha256": "585446a4c0839204d8be2af0e66473fb91dd069d13c5d3f51ffbb75886c78000",
     "scope": "Corresponding third-party sources, patches and original build configuration; no application source",
     "originalArchiveVersion": "0.9.0-beta.2",
-    "reuse": "Byte-identical archive copied under the 4.3 filename. Electron 44.3.0 and its Chromium/FFmpeg runtime remain unchanged; original internal beta-2 headings are retained."
+    "reuse": "Byte-identical earlier archive under this release filename. Electron44.3.0, Chromium152.0.7977.78 and FFmpeg unchanged; original archive headings retained."
   },
-  "publicTagRole": "Public documentation and feedback repository revision; not public application source",
-  "qualificationHistory": {
-    "file": "beta4-series-qualification.json",
-    "sha256": "b4c5cbaaf3d33b65c1d702cf707ba25a96a23a62e0121bdbab226f802622224e",
-    "scope": "Explicitly version-bound earlier checks; not reruns on 4.3"
-  },
-  "qualificationPolicy": "Current package provenance and focused 4.3 installed-app checks are distinct from inherited earlier workflow checks. No fabricated full lifecycle or uninstall receipts."
+  "thirdPartyNotices": {
+    "file": "Turniermanager-0.10.0-beta.4-notices.zip",
+    "bytes": 8397521,
+    "sha256": "151501fc530fcbd4eb0e65649bc5a2a7c71110f3fdb523030e4dbe78e4ed4a18",
+    "scope": "Both actual packages: complete current/historical terms, original target-specific licenses and provenance"
+  }
 }
