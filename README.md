@@ -50,6 +50,11 @@ Ob und in welchem Umfang Pro entsteht, hängt von der Nutzung und dem Feedback z
 
 [Pro-Ausblick auf der Website](https://poker-turniermanager.pages.dev/de/#pro)
 
+## Anleitungen für den Turnierabend
+
+- [Blindstruktur mit Startstack, Levels und Pausen planen](https://poker-turniermanager.pages.dev/de/guides/blind-structure/)
+- [Offline-Probelauf mit Turnieruhr und separatem TV durchführen](https://poker-turniermanager.pages.dev/de/guides/offline-poker-clock/)
+
 ## Feedback
 
 **Privat, ohne GitHub-Konto:** [Feedback per E-Mail](mailto:arnefranz@gmail.com?subject=Turniermanager%20%E2%80%94%20Feedback). Das öffnet dein Mailprogramm; gesendet wird erst dort. Die [Feedbackseite](https://poker-turniermanager.pages.dev/de/feedback/) zeigt die Adresse zum Kopieren, falls kein Mailprogramm eingerichtet ist.

@@ -50,6 +50,11 @@ Whether Pro is developed, and what it includes, depends on beta usage and feedba
 
 [Pro roadmap on the website](https://poker-turniermanager.pages.dev/en/#pro)
 
+## Tournament night guides
+
+- [Plan a blind structure with starting stacks, levels and breaks](https://poker-turniermanager.pages.dev/en/guides/blind-structure/)
+- [Rehearse the offline tournament clock and separate TV display](https://poker-turniermanager.pages.dev/en/guides/offline-poker-clock/)
+
 ## Feedback
 
 **Private, no GitHub account:** [Send feedback by email](mailto:arnefranz@gmail.com?subject=Turniermanager%20%E2%80%94%20feedback). This opens your mail app; you send the message there. The [feedback page](https://poker-turniermanager.pages.dev/en/feedback/) has an address you can copy if no mail app is configured.
