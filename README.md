@@ -54,6 +54,7 @@ Ob und in welchem Umfang Pro entsteht, hängt von der Nutzung und dem Feedback z
 
 - [Blindstruktur mit Startstack, Levels und Pausen planen](https://poker-turniermanager.pages.dev/de/guides/blind-structure/)
 - [Offline-Probelauf mit Turnieruhr und separatem TV durchführen](https://poker-turniermanager.pages.dev/de/guides/offline-poker-clock/)
+- [Blindstruktur-Rechner](https://blindlevel-planer.pages.dev/de/) – Zeitbudget und Pause auf acht Level verteilen und den Ablauf ausdrucken.
 
 ## Feedback
 

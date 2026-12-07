@@ -54,6 +54,7 @@ Whether Pro is developed, and what it includes, depends on beta usage and feedba
 
 - [Plan a blind structure with starting stacks, levels and breaks](https://poker-turniermanager.pages.dev/en/guides/blind-structure/)
 - [Rehearse the offline tournament clock and separate TV display](https://poker-turniermanager.pages.dev/en/guides/offline-poker-clock/)
+- [Blind structure calculator](https://blindlevel-planer.pages.dev/en/) – split your time budget across eight levels and a break, then print the schedule.
 
 ## Feedback
 
